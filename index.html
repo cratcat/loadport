@@ -89,9 +89,6 @@
         <i data-lucide="info" class="h-4 w-4 shrink-0 text-amber-600"></i>
         <span id="storage-notice-text">현재 데이터는 <strong>이 브라우저에만 임시 저장</strong>됩니다. 여러 명이 공유하려면 상단 <strong>GitHub 연동</strong> 또는 <strong>JSON 저장 / 불러오기</strong>를 사용하세요.</span>
       </div>
-      <button id="btn-reset-demo" type="button" class="shrink-0 font-semibold text-amber-800 underline underline-offset-2 hover:text-amber-950">
-        샘플 데이터 복원
-      </button>
     </div>
 
     <!-- KPI Summary Cards -->
@@ -1476,13 +1473,6 @@
           }
         };
         reader.readAsText(file, 'utf-8');
-      });
-
-      document.getElementById('btn-reset-demo').addEventListener('click', () => {
-        state.equipment = clone(DEFAULT_DATA);
-        saveData();
-        resetFilters();
-        showToast('샘플 설비 데이터로 복원했습니다.');
       });
 
       // ESC closes open modals
