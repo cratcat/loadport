@@ -1,0 +1,206 @@
+[
+  {
+    "id": "IMP-01",
+    "model": "Bay-A1 / High Current",
+    "ports": [
+      {
+        "name": "LP1",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP2",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP3",
+        "status": "UNUSED",
+        "memo": "[센서 이상] Placement 센서 간헐적 오감지로 미사용",
+        "author": "김엔지니어",
+        "updatedAt": "2026-12-29 14:20"
+      },
+      {
+        "name": "LP4",
+        "status": "IDLE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      }
+    ]
+  },
+  {
+    "id": "IMP-02",
+    "model": "Bay-A1 / High Current",
+    "ports": [
+      {
+        "name": "LP1",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP2",
+        "status": "IDLE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP3",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP4",
+        "status": "PM",
+        "memo": "[PM 예정] 도어 실린더 윤활 점검 진행",
+        "author": "박선임",
+        "updatedAt": "2026-12-29 09:10"
+      }
+    ]
+  },
+  {
+    "id": "IMP-03",
+    "model": "Bay-A2 / Medium Current",
+    "ports": [
+      {
+        "name": "LP1",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP2",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP3",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP4",
+        "status": "IDLE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      }
+    ]
+  },
+  {
+    "id": "IMP-04",
+    "model": "Bay-A2 / Medium Current",
+    "ports": [
+      {
+        "name": "LP1",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP2",
+        "status": "UNUSED",
+        "memo": "[OHT 통신 오류] E84 PIO 보드 교체 대기",
+        "author": "이책임",
+        "updatedAt": "2026-12-28 22:45"
+      },
+      {
+        "name": "LP3",
+        "status": "UNUSED",
+        "memo": "[예비 포트] 증설 테스트 전까지 닫음",
+        "author": "최주임",
+        "updatedAt": "2026-12-27 16:00"
+      },
+      {
+        "name": "LP4",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      }
+    ]
+  },
+  {
+    "id": "IMP-05",
+    "model": "Bay-B1 / High Energy",
+    "ports": [
+      {
+        "name": "LP1",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP2",
+        "status": "IDLE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP3",
+        "status": "UNUSED",
+        "memo": "[도어/클램프 불량] Clamp Lock 알람 반복 발생",
+        "author": "정매니저",
+        "updatedAt": "2026-12-29 18:05"
+      },
+      {
+        "name": "LP4",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      }
+    ]
+  },
+  {
+    "id": "IMP-06",
+    "model": "Bay-B1 / High Energy",
+    "ports": [
+      {
+        "name": "LP1",
+        "status": "IDLE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP2",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP3",
+        "status": "IDLE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP4",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      }
+    ]
+  }
+]
