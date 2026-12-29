@@ -1,5 +1,39 @@
 [
   {
+    "id": "IAT4201",
+    "model": "",
+    "ports": [
+      {
+        "name": "LP1",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": "2026-12-30 04:36"
+      },
+      {
+        "name": "LP2",
+        "status": "ACTIVE",
+        "memo": "",
+        "author": "",
+        "updatedAt": "2026-12-30 04:36"
+      },
+      {
+        "name": "LP3",
+        "status": "IDLE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      },
+      {
+        "name": "LP4",
+        "status": "IDLE",
+        "memo": "",
+        "author": "",
+        "updatedAt": ""
+      }
+    ]
+  },
+  {
     "id": "IMP-01",
     "model": "Bay-A1 / High Current",
     "ports": [
